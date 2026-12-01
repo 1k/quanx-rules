@@ -1,7 +1,7 @@
 # NAME: Google 服务
 # AUTHOR: Yin
 # REPO: https://github.com/1k/quanx-rules
-# UPDATED: 2026-11-08
+# UPDATED: 2026-12-01
 # Google 服务分流规则（OAuth、Play API 等），走谷歌服务策略组
 
 HOST-SUFFIX, oauthaccountmanager.googleapis.com, 谷歌服务
@@ -11,3 +11,16 @@ HOST-SUFFIX, myaccount.google.com, 谷歌服务
 HOST-SUFFIX, oauth2.googleapis.com, 谷歌服务
 HOST-SUFFIX, www.googleapis.com, 谷歌服务
 HOST-SUFFIX, g.co, 谷歌服务
+HOST-SUFFIX, c.gle, 谷歌服务
+HOST-SUFFIX, gstatic.com, 谷歌服务
+HOST-SUFFIX, ggpht.com, 谷歌服务
+HOST-SUFFIX, goo.gl, 谷歌服务
+HOST-SUFFIX, gmail.com, 谷歌服务
+HOST-SUFFIX, firebaseapp.com, 谷歌服务
+HOST-SUFFIX, firebaseio.com, 谷歌服务
+HOST-SUFFIX, blogspot.com, 谷歌服务
+HOST-SUFFIX, android.com, 谷歌服务
+HOST-SUFFIX, deepmind.com, 谷歌服务
+HOST-SUFFIX, kaggle.com, 谷歌服务
+HOST-SUFFIX, chromium.org, 谷歌服务
+HOST-SUFFIX, withgoogle.com, 谷歌服务
