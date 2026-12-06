@@ -1,5 +1,5 @@
 # NAME: Ai Rules
-# UPDATED: 2026-11-26
+# UPDATED: 2026-12-06
 
 payload:
 # > Ai general rules
@@ -47,6 +47,7 @@ payload:
 # > Google AI (Gemini/Bard)
   - DOMAIN,ai.google.dev
   - DOMAIN,makersuite.google.com
+  - DOMAIN,aistudio.google.com
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,apis.google.com
   - DOMAIN-SUFFIX,clients6.google.com
@@ -60,6 +61,10 @@ payload:
   - DOMAIN-SUFFIX,googleusercontent.com
   - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+
+# > Antigravity
+  - DOMAIN,antigravity.google
+  - DOMAIN,antigravity-unleash.goog
 
 # > JetBrains AI
   - DOMAIN-SUFFIX,grazie.ai
@@ -112,11 +117,13 @@ payload:
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,livekit.cloud
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,azureedge.net
   - DOMAIN-SUFFIX,imgix.net
 
