@@ -15,7 +15,6 @@ DOMAIN,sycm.mmstat.com
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
 # > google
-DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,googletraveladservices.com
 DOMAIN,clientservices.googleapis.com
 DOMAIN,update.googleapis.com
