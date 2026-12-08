@@ -1,7 +1,7 @@
 # NAME: Google 服务
 # AUTHOR: Yin
 # REPO: https://github.com/1k/quanx-rules
-# UPDATED: 2026-12-03
+# UPDATED: 2026-12-09
 # Google 服务分流规则（OAuth、Play API 等），走谷歌服务策略组
 
 HOST-SUFFIX, oauthaccountmanager.googleapis.com, 谷歌服务
@@ -25,6 +25,7 @@ HOST-SUFFIX, kaggle.com, 谷歌服务
 HOST-SUFFIX, chromium.org, 谷歌服务
 HOST-SUFFIX, withgoogle.com, 谷歌服务
 HOST-SUFFIX, antigravity.google.com, 谷歌服务
+HOST-SUFFIX, google, 谷歌服务
 IP-CIDR, 8.8.4.0/24, 谷歌服务, no-resolve
 IP-CIDR, 8.8.8.0/24, 谷歌服务, no-resolve
 IP-CIDR, 64.233.160.0/19, 谷歌服务, no-resolve
